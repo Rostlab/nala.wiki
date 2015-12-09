@@ -63,7 +63,7 @@ Pre-processing does split the text in sentences and then tokenizes it, so that t
 ![tmVar Pipeline](http://i.imgur.com/gvih6bY.png)
 > Pipeline overview of tmVar. The system includes three major components: pre-processing (tokenization, splitting, feature generation), mutation identification (CRFs) and post-processing. [15]
 
-### NL Mentions
+### Natural Language Mentions (NL)
 
 All these previous mentioned methods [8], [15] mostly concentrate on high performance on mentions containing some sort of nomenclature or code, which is captured by some kind of pattern recognition method, like regular expressions. The difficulty with these is the capturing of standard mutation mentions. But humans tend to use natural language (NL) for protein mutation mentions as well. Since NL mentions were never really treated, in this thesis studies NL mentions as the major factor to improve the performance of literature curation. The first goal is to show the significance of NL mentions through some analysis focused on NL mentions. The IDP4 corpus [17], which contains many natural language mutation mentions, is used to get an understanding how NL mutation mentions behave.
 In the framework of the group, we decided to split this task into two subtasks.
