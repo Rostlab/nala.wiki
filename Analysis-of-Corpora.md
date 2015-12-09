@@ -4,7 +4,7 @@ General Information
 To develop good machine learning methods in text mining the researcher needs to have a good golden corpus, that he needs to understand in order to expose the right attributes and create good features. Therefore this section describes the corpora that were used in the process of this thesis and the project.
 We decided to extend the corpora selection to not only include our own corpus - IDP4, but to have comparable data that we can use for performance evaluation with other methods. A mix of state of the art corpora, full-text and abstract corpora as well as the mix of corpora just having ST mentions annotated.
 
-Corpora are saved in [`resources/corpora`](https://github.com/carstenuhlig/thesis-alex-carsten/tree/develop/resources/corpora)
+Corpora are saved in [`resources/corpora`](../../tree/HEAD/resources/corpora)
 
 A List of available corpora:
 
