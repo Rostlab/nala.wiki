@@ -1,6 +1,6 @@
 ## Semi-supervised learning for biomedical named-entity recognition
 
-### Abstract
+### (TODO update with actual final abstract) Abstract
 
 As the volume of published research in the biomedical domain increases, the need for effective information extraction systems grows with it. In this context, the task of named-entity recognition (NER), defined as classifying chunks of text in natural language to a set of predefined categories such as genes, proteins or other entities, is essential.
 
@@ -10,4 +10,14 @@ To combat the lack of large annotated corpora, we turn to the exploitation of la
 
 In support of the thesis, to evaluate the semi-supervised learning approach, we aim to develop a complete pipeline for biomedical named-entity recognition including preprocessing steps, feature generation, model learning and normalized prediction.
 
+## Deliverables
 
+* [TODO Thesis](TODO)
+* [TODO Slides](TODO)
+
+## Timeframe
+
+* Actual start: **@March 26th, 2015**
+* Official start: **@June 15th, 2015**
+* Official end: **@December 15th, 2015**
+* Actual end: **TODO**
