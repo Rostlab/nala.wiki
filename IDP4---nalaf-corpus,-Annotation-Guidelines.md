@@ -1,0 +1,7 @@
+* [Use all original IDP4 guidelines](https://www.tagtog.net/jmcejuela/IDP4/-settings) (Contact @jmcejuela if these are not open sourced yet)
+
+## Extra within this project
+
+* Do annotate Gene markers
+  * ```microsatellite marker "D20S829"```
+* When there are words that add information about the mutation like "conserved" or "nonconservative", they should be added.
