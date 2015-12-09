@@ -16,7 +16,7 @@ MutationFinder | MutationFinder: A high-performance system for extracting point 
 SETH | Thomas, P., Rocktäschel, T., Mayer, Y., and Leser, U. (2014) | 2014 | 630 abstracts | aims at standard mutation mentions| [github](https://github.com/rockt/SETH/tree/master/resources/SETH-corpus)
 Verspoor | [Annotating the biomedical literature for the human variome](http://database.oxfordjournals.org/content/2013/bat019.full) | 2013 | 10 Full | Only full text | [tar.gz](http://www.opennicta.com.au/__data/assets/file/0005/37904/variome_annotation_corpus.tar.gz)
 
-|Name, Year | Docs | Abs | Full | Tokens | HypAbs|
+|Name, Year | Docs | Abs | Fulls | Tokens | NormAbs|
 |:----|----:|----:|---:|---:|---:|
 |IDP4, 2015 | 163 | 85 | 78 | 338098 | 1411.05 |
 |tmVar, 2013 | 500 | 500 | 0 | 118753 | 500 |
@@ -24,7 +24,12 @@ Verspoor | [Annotating the biomedical literature for the human variome](http://d
 |MutationFinder, 2007 | 588 | 588 | 0 | 953841 | 588 |
 |SETH, 2014 | 630 | 630 | 0 | 110562 | 630|
 
-Table of used corpora in the framework of the project. "Docs" stands for Number of documents, "Abs" for number of abstracts only, "Full" for number of full-text documents, "Tokens" for the total amount of tokens by using the **NLTKTokenizer** and "HypAbs" represents the hypothetical amount of abstracts.
+Caption of table:
+  * "Docs" stands for Number of documents
+  * "Abs" for number of abstracts only
+  * "Fulls" for number of full-text documents
+  * "Tokens" for the total amount of tokens by using the **NLTKTokenizer**
+  * "NormAbs" represents the hypothetical normalized number of abstracts (TODO @carstenuhlig fix calculation explain how it's calculated)
 
 Corpora
 -------
