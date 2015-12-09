@@ -1,4 +1,7 @@
 * [Introductory project presentation at Rostlab](http://1drv.ms/1KhYwKe)
+* Theses Documentation:
+  * [[Thesis Carsten]]
+  * [[Thesis Aleksandar]]
 
 ## Goals of 2 theses and this method:
 
@@ -21,8 +24,3 @@
 4. Paper
   * Full draft (1 or 2 papers?) by end of August submittable to Burkhard Rost
   * Submit by September-October
-
-### Theses Documentation
-
-* [[Thesis Carsten]]
-* [[Thesis Aleksandar]]
