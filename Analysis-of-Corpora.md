@@ -29,7 +29,7 @@ Caption of table:
   * "Abs" for number of abstracts only
   * "Fulls" for number of full-text documents
   * "Tokens" for the total amount of tokens by using the **NLTKTokenizer**
-  * "NormAbs" represents the hypothetical normalized number of abstracts (TODO @carstenuhlig fix calculation explain how it's calculated)
+  * "NormAbs" represents the hypothetical normalized number of abstracts (TODO @carstenuhlig fix calculation explain how it's calculated. See [#4](../../issues/4))
 
 Corpora
 -------
