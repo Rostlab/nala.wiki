@@ -15,6 +15,7 @@ tmVar | Wei C-H, Harris BR, Kao H-Y, Lu Z (2013) | 2013 | 500 Abstracts | state 
 MutationFinder | MutationFinder: A high-performance system for extracting point mutation mentions from text | 2007 | 813 Abstracts | annotations not available for our own validation | [tar.gz](http://mutationfinder.sourceforge.net/JBCB07_supp_material.tar.gz)
 SETH | Thomas, P., Rocktäschel, T., Mayer, Y., and Leser, U. (2014) | 2014 | 630 abstracts | aims at standard mutation mentions| [github](https://github.com/rockt/SETH/tree/master/resources/SETH-corpus)
 Verspoor | [Annotating the biomedical literature for the human variome](http://database.oxfordjournals.org/content/2013/bat019.full) | 2013 | 10 Full | Only full text | [tar.gz](http://www.opennicta.com.au/__data/assets/file/0005/37904/variome_annotation_corpus.tar.gz)
+OSIRIS | [Link](http://www.biomedcentral.com/1471-2105/9/84) | 2008 | 105 Abstracts | As first observation, standard mentions only | [link](https://sites.google.com/site/laurafurlongweb/databases-and-tools/corpora/)
 
 |Name, Year | Docs | Abs | Fulls | Tokens | NormAbs|
 |:----|----:|----:|---:|---:|---:|
@@ -23,6 +24,7 @@ Verspoor | [Annotating the biomedical literature for the human variome](http://d
 |Verspoor, 2012 | 10 | 0 | 10 | 38384 | 144.4 |
 |MutationFinder, 2007 | 588 | 588 | 0 | 953841 | 588 |
 |SETH, 2014 | 630 | 630 | 0 | 110562 | 630|
+|OSIRIS, 2008 | ? | ? | ? | ? | ? |
 
 Caption of table:
   * "Docs" stands for Number of documents
