@@ -14,7 +14,7 @@ By the end of the thesis, the main deliverable will be a pipeline for mutation m
 ## Deliverables
 
 * [Thesis](https://www.dropbox.com/s/s12p2yk53blsgh5/Bachelor%20Thesis.pdf)
-* [TODO Slides](TODO)
+* [Presentation](https://www.dropbox.com/s/obl2ih4s9yqg5lp/Bachelor%20Thesis%20Presentation.pdf?dl=0)
 
 ## Timeframe
 
