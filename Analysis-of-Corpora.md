@@ -34,6 +34,8 @@ Caption of table:
   * "Tokens" for the total amount of tokens by using the **NLTKTokenizer**
   * "NormAbs" represents the hypothetical normalized number of abstracts (TODO @carstenuhlig fix calculation explain how it's calculated. See [#4](../../issues/4))
 
+###### Average per Abstract over all Corpora: 211,100511 (OSIRIS not included)
+
 Corpora
 -------
 
@@ -59,11 +61,10 @@ Corpus was created using keyword filters in pubmed. And tagtog.net was used.
 |-------|-------|
 |Full documents| 78 |
 |Abstract documents| 163 |
-|Full doc tokens| 299042 |
-|Abstract doc tokens| 39056 |
-|All tokens| 338098 |
-|Average tokens per abstract| 239.61 |
-|Hypothetical abstract nr| 1411.05 |
+|Full doc tokens| 298510 |
+|Abstract doc tokens| 39583 |
+|All tokens| 338093 |
+|Hypothetical abstract nr| 1601 |
 
 ![Imgur NL vs Total](http://i.imgur.com/HaY0sJH.png)
 ![Imgur Abstract vs Full](http://i.imgur.com/HBzmoZ3.png)
@@ -120,8 +121,7 @@ CBBresearch/Lu/pub/tmVar
 |Full doc tokens| 0 |
 |Abstract doc tokens| 118753 |
 |All tokens| 118753 |
-|Average tokens per abstract| 237.51 |
-|Hypothetical abstract nr| 500.00 |
+|Hypothetical abstract nr | 562 |
 
 ![Imgur NL vs Total](http://i.imgur.com/UvezSFw.png)
 
@@ -157,8 +157,7 @@ SETH is a software that performs named entity recognition (NER) of single nucleo
 |Full doc tokens| 0 |
 |Abstract doc tokens| 110562 |
 |All tokens| 110562 |
-|Average tokens per abstract| 175.50 |
-|Hypothetical abstract nr| 630.00 |
+|Hypothetical abstract nr| 523 |
 
 ![Imgur NL vs Total](http://i.imgur.com/Tp9Tvd4.png)
 
@@ -194,11 +193,10 @@ A corpus of 10 full text publications, known as the Variome Corpus or alternativ
 |-------|-------|
 |Full documents| 10 |
 |Abstract documents| 10 |
-|Full doc tokens| 38384 |
-|Abstract doc tokens| 2856 |
-|All tokens| 41240 |
-|Average tokens per abstract| 285.60 |
-|Hypothetical abstract nr| 144.40 |
+|Full doc tokens| 38792 |
+|Abstract doc tokens| 2944 |
+|All tokens| 41736 |
+|Hypothetical abstract nr| 197 |
 
 ![Imgur NL vs Total](http://i.imgur.com/RJ0HB9s.png)
 ![Imgur Abstract vs Full](http://i.imgur.com/Ikazrpn.png)
@@ -225,12 +223,11 @@ A gold standard corpus for mutation extraction systems consisting of 1515 human-
 |Property | Stat |
 |-------|-------|
 |Full documents| 0 |
-|Abstract documents| 588 |
+|Abstract documents| 813 |
 |Full doc tokens| 0 |
-|Abstract doc tokens| 953841 |
-|All tokens| 953841 |
-|Average tokens per abstract| 1622.18 |
-|Hypothetical abstract nr| 588.00 |
+|Abstract doc tokens| 168906 |
+|All tokens| 168906 |
+|Hypothetical abstract nr| 800 |
 
 -----
 [Link to definitions](https://github.com/carstenuhlig/thesis-alex-carsten/blob/master/notes/definitions.md#definitions-of-natural-language-mutation-mentions)
