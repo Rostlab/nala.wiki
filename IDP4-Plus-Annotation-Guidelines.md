@@ -7,3 +7,4 @@
 * Do annotate Gene markers
   * ```microsatellite marker "D20S829"```
 * When there are words that add information about the mutation like "conserved" or "nonconservative", they should be added.
+* `[...]of the N-terminal tail[...]` partly deleted proteins, where the part is specified (e.g. n-terminal) should be added
