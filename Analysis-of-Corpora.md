@@ -20,6 +20,7 @@ OSIRIS | [Link](http://www.biomedcentral.com/1471-2105/9/84) | 2008 | 105 Abstra
 |Name, Year | Docs | Abs | Fulls | Tokens | NormAbs|
 |:----|----:|----:|---:|---:|---:|
 |IDP4, 2015 | 163 | 85 | 78 | 338093 | 1601 |
+|IDP4+ (It7), 2016 | 232 | 154 | 78 | 353431 | 1674 |
 |tmVar, 2013 | 500 | 500 | 0 | 118753 | 562 |
 |Verspoor, 2012 | 10 | 0 | 10 | 41736 | 197 |
 |MutationFinder, 2007 | 813 | 588 | 0 | 168906 | 800 |
