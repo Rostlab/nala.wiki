@@ -2,7 +2,7 @@
 
 * [Use all original IDP4 guidelines](https://www.tagtog.net/jmcejuela/IDP4/-settings) (Contact @jmcejuela if these are not open sourced yet)
 
-* As a rule of thumb: if in doubt include as many information as possible for the annotation
+* As a rule of thumb: if in doubt include as much information as possible for the annotation
 
 
 ## Extra within this project
