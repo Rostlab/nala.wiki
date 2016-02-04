@@ -13,7 +13,7 @@ In support of the thesis, to evaluate the semi-supervised learning approach, we 
 ## Deliverables
 
 * [Thesis](https://github.com/abojchevski/nala/files/64110/bojchevski_thesis.pdf)
-* [TODO Slides](TODO)
+* [Slides](https://github.com/abojchevski/nala/files/117752/template_Beamer.pdf)
 
 ## Timeframe
 
