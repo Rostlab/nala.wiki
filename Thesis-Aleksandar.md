@@ -33,7 +33,7 @@ additional NL mentions. Finally, and in support of evaluating our semi-supervise
 learning approach, we develop a complete pipeline for biomedical named-entity recognition
 including preprocessing steps, feature generation, model learning and normalized
 predictions. Our extended corpus, NER tool and pipeline framework are all open
-sourced on GitHub (❤tt♣s✿✴✴❣✐t❤✉❜✳❝♦♠✴❘♦st❧❛❜✴♥❛❧❛).
+sourced on GitHub (https://github.com/Rostlab/nala/).
 
 ## Deliverables
 
