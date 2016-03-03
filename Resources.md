@@ -1,1 +1,1 @@
-* [Word Embeddings Model](https://rostlab.org/~cejuela/model.tar.gz)
+* [Word Embeddings Model](https://rostlab.org/~cejuela/model.tar.gz) (https://rostlab.org/~cejuela/model.tar.gz)
