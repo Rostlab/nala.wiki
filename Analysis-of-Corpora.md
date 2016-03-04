@@ -17,7 +17,7 @@ SETH | Thomas, P., Rocktäschel, T., Mayer, Y., and Leser, U. (2014) | 2014 | 63
 Variome | [Annotating the biomedical literature for the human variome](http://database.oxfordjournals.org/content/2013/bat019.full) | 2013 | 10 Full | Only full text | [tar.gz](http://www.opennicta.com.au/__data/assets/file/0005/37904/variome_annotation_corpus.tar.gz)
 OSIRIS | [Link](http://www.biomedcentral.com/1471-2105/9/84) | 2008 | 105 Abstracts | As first observation, standard mentions only | [link](https://sites.google.com/site/laurafurlongweb/databases-and-tools/corpora/)
 Open Mutation Miner (OMM) | | | | | 
-SNP Corpus | | | | | 
+SNP Corpus | | | | [from Fraunhofer Inst.](http://www.scai.fraunhofer.de/en/business-research-areas/bioinformatics/research-development/information-extraction-semantic-text-analysis/named-entity-recognition/snp-normalization-corpus.html) | 
 
 |Name, Year | Docs | Abs | Fulls | Tokens | NormAbs|
 |:----|----:|----:|---:|---:|---:|
