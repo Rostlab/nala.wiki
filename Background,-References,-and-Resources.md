@@ -94,8 +94,7 @@ The ratio of NL mutation mentions between abstract and full-text documents would
 
 ![RatioAbstractFull](http://i.imgur.com/OiXExcX.png)
 
-The algorithm that was used to calculate is the class SimpleExclusiveDefiner
-defined in nala.preprocessing.definers.
+The algorithm that was used to calculate was the class `SimpleExclusiveDefiner` defined in `nala.preprocessing.definers`.
 
 #### Natural Language Definitions as Algorithms
 
