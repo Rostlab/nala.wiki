@@ -103,8 +103,8 @@ To do the automatic analysis we defined an interface nala.preprocessing.definers
 |Sub-class | Type | Full Name | 2-class separation | Meaning | example Method |
 |:----|:----|----|:----|----|----|
 |0 | ST | standard mutation mention | ST | pure nomenclature | MutationFinder [8] |
-|1 | SS | semi-standard mutation mention | NL | mutation mention that contains some NL attributes | tmVar [15] |
-|2 | NL | natural language mutation mention | NL | pure natural language mutation mention | nala Framework |
+|2 | SS | semi-standard mutation mention | NL | mutation mention that contains some NL attributes | tmVar [15] |
+|1 | NL | natural language mutation mention | NL | pure natural language mutation mention | nala Framework |
 
 > **Table of subclasses used.** ST stands for standard mention, SS for semi-standard and NL for natural language mention. Each of them are specific to protein mutations, but can be modified by simply changing the dictionaries and regular expressions used for classification.
 
