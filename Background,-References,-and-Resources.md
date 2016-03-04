@@ -170,12 +170,12 @@ This would make our workflow much easier too, since we would not have to find wa
 
 One of the [goals](https://github.com/carstenuhlig/thesis-alex-carsten/wiki#goals-of-2-theses-and-this-method) of this project was to determine the significance of natural language mentions, in order to decide if it is worth putting effort into improving prediction performance for such mentions. Other existing methods at the moment such as tmVar, Mutation Finder and SETH, only focus on predicting mutation mentions in standard (or semi-standard) format, which is naturally an easier task. So the motivation behind exploring natural language mention is to provide the community a tool which can handle them nicely should they provide to be significant.
 
-| Corpus | NL | Non-reccuring NL | At least 1 Non-recurring NL|
-| ---- | ---- :| ---- :| ---- :|
+| Corpus | NL | Non-reccuring NL | At least 1 Non-recurring NL |
+|----|----:|----:|----:|
 | IDP4 | 24.31 % | 10.19 % | 31.52 %|
-| Verspoor | 73.87 % | 4.95 % | 40.00 %|In order to determine the significance of NL mentions we performed several analysis. First is finding the rat
+| Verspoor | 73.87 % | 4.95 % | 40.00 %|
 
- standard vs NL mentions in abstracts & full texts. Those statistics for different corpora can be found [here.](https://github.com/carstenuhlig/thesis-alex-carsten/wiki/Corpora#corpora)
+In order to determine the significance of NL mentions we performed several analysis. First is finding the ratio of standard vs NL mentions in abstracts & full texts. Those statistics for different corpora can be found [here.](https://github.com/carstenuhlig/thesis-alex-carsten/wiki/Corpora#corpora)
 
 The second analysis focused on finding the percentage of mutation mentions in natural language that don't appear as standard mention. In other words if some mention appears as both NL and standard mention withing the same text then the significance is significantly lower compared to mentions of mutations that only appear as NL mention and are not translated into a standard mention. In order to do that we manually inspected the mutation mentions of every article for two annotators from the IDP4 corpus and from the Verspoor corpus as well. For each article we recorded:
 * the total number of mentions
