@@ -15,6 +15,9 @@ tmVar | Wei C-H, Harris BR, Kao H-Y, Lu Z (2013) | 2013 | 500 Abstracts | state 
 MutationFinder | MutationFinder: A high-performance system for extracting point mutation mentions from text | 2007 | 813 Abstracts | annotations not available for our own validation | [MF v1.1](http://bionlp-corpora.sourceforge.net/proteinresidue/) [supplemental](http://mutationfinder.sourceforge.net/JBCB07_supp_material.tar.gz)
 SETH | Thomas, P., Rocktäschel, T., Mayer, Y., and Leser, U. (2014) | 2014 | 630 abstracts | aims at standard mutation mentions| [github](https://github.com/rockt/SETH/tree/master/resources/SETH-corpus)
 Variome | [Annotating the biomedical literature for the human variome](http://database.oxfordjournals.org/content/2013/bat019.full) | 2013 | 10 Full | Only full text | [tar.gz](http://www.opennicta.com.au/__data/assets/file/0005/37904/variome_annotation_corpus.tar.gz)
+
+Variome_120 | [subset 118 + 2 extra NL](http://www.ncbi.nlm.nih.gov/pubmed/25285203.2) | 2014 | 10 Full | Only full text | [here](https://bitbucket.org/readbiomed/mutationtoolcomparison/src/84bd508bea8f412fbc173bc89d83bf29caebf2ec/data/Variome_corpus/annotations_mutations_explicit/?at=default)
+
 OSIRIS | [Link](http://www.biomedcentral.com/1471-2105/9/84) | 2008 | 105 Abstracts | As first observation, standard mentions only | [link](https://sites.google.com/site/laurafurlongweb/databases-and-tools/corpora/)
 Open Mutation Miner (OMM) | | | | | 
 SNP Corpus | | | | [from Fraunhofer Inst.](http://www.scai.fraunhofer.de/en/business-research-areas/bioinformatics/research-development/information-extraction-semantic-text-analysis/named-entity-recognition/snp-normalization-corpus.html) | 
