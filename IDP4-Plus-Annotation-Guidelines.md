@@ -1,4 +1,4 @@
-(IDP4+ corpus == original IDP4 corpus + corpus created in this nala project)
+IDP4+ corpus == original IDP4 corpus + nala corpus (corpus created in the nala project)
 
 * [Use all original IDP4 guidelines](https://www.tagtog.net/jmcejuela/IDP4/-settings) (Contact @jmcejuela if these are not open sourced yet)
 
