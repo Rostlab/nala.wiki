@@ -247,3 +247,31 @@ A gold standard corpus for mutation extraction systems consisting of 1515 human-
 4. general stats e.g. amount of documents
 5. nl definitions stats
 ```
+
+---
+
+## Other Notes
+
+SETH:
+
+- no rsids (however, it has some annotated)
+- No genetic markers (however, it has some annotated)
+- Mostly no unnumbered
+
+tmVar_test:
+
+- Yes rsids
+- No genetic markers
+- Mostly yes unnumbered
+
+Variome120:
+
+- No rsids at all
+- No genetic markers
+- No unnumbered
+
+nala_test:
+
+- Yes rsids
+- Yes genetic markers
+- Mostly no unnumbered
