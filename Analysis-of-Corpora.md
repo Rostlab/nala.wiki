@@ -18,7 +18,7 @@ Variome | [Annotating the biomedical literature for the human variome](http://da
 Variome_120 | [subset 118 + 2 extra NL](http://www.ncbi.nlm.nih.gov/pubmed/25285203.2) | 2014 | 10 Full | Only full text | [here](https://bitbucket.org/readbiomed/mutationtoolcomparison/src/84bd508bea8f412fbc173bc89d83bf29caebf2ec/data/Variome_corpus/annotations_mutations_explicit/?at=default)
 OSIRIS | [Link](http://www.biomedcentral.com/1471-2105/9/84) | 2008 | 105 Abstracts | As first observation, standard mentions only | [link](https://sites.google.com/site/laurafurlongweb/databases-and-tools/corpora/)
 Open Mutation Miner (OMM) | | | | | 
-SNP Corpus | | | | [from Fraunhofer Inst.](http://www.scai.fraunhofer.de/en/business-research-areas/bioinformatics/research-development/information-extraction-semantic-text-analysis/named-entity-recognition/snp-normalization-corpus.html) | 
+SNP Corpus | | | | [from Fraunhofer Inst.](http://www.scai.fraunhofer.de/en/business-research-areas/bioinformatics/downloads/corpus-for-normalization-of-variation-mentions.html) and [paper](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3194196/)| 
 
 |Name, Year | Docs | Abs | Fulls | Tokens | NormAbs|
 |:----|----:|----:|---:|---:|---:|
