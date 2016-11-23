@@ -19,6 +19,9 @@ Variome_120 | [subset 118 + 2 extra NL](http://www.ncbi.nlm.nih.gov/pubmed/25285
 OSIRIS | [Link](http://www.biomedcentral.com/1471-2105/9/84) | 2008 | 105 Abstracts | As first observation, standard mentions only | [link](https://sites.google.com/site/laurafurlongweb/databases-and-tools/corpora/)
 Open Mutation Miner (OMM) | | | | | 
 SNP Corpus | | | | [from Fraunhofer Inst.](http://www.scai.fraunhofer.de/en/business-research-areas/bioinformatics/downloads/corpus-for-normalization-of-variation-mentions.html) and [paper](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3194196/)| 
+LEAP-FS / Protein Residue Corpus | [Ravikumar et al](http://jbiomedsem.biomedcentral.com/articles/10.1186/2041-1480-3-S3-S2) | 2012 | 50 Full | texts not given (only PMIDs) | [tar.gz](http://bionlp-corpora.sourceforge.net/proteinresidue/)
+
+
 
 |Name, Year | Docs | Abs | Fulls | Tokens | NormAbs|
 |:----|----:|----:|---:|---:|---:|
